@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cabaz.pt - Produtos Scraping</title>
+    <style>
+      body{font-family:Arial,sans-serif;margin:0;background:#f3f5f7;color:#1e2933}
+      .wrap{max-width:1360px;margin:22px auto;padding:0 14px}
+      .card{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 6px 16px rgba(0,0,0,.07)}
+      .row{display:flex;gap:10px;flex-wrap:wrap}
+      input,select,button{padding:10px;border:1px solid #d8e1e8;border-radius:8px}
+      input,select{background:#fff}
+      button{border:0;background:#2458a6;color:#fff;font-weight:700;cursor:pointer}
+      button.green{background:#0a7a35}
+      table{width:100%;border-collapse:collapse;font-size:12px}
+      th,td{border-bottom:1px solid #e6edf3;padding:8px;text-align:left;vertical-align:top}
+      .url{max-width:360px;word-break:break-all}
+      .desc{max-width:280px;word-break:break-word}
+      .img-grid{display:flex;gap:6px;flex-wrap:wrap}
+      .img-grid img{width:48px;height:48px;object-fit:cover;border-radius:6px;border:1px solid #d6e2ef}
+      .muted{font-size:12px;color:#5c6b78}
+      .pager{display:flex;gap:8px;align-items:center}
+      .status{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700}
+      .s-done{background:#e8f7ed;color:#1f7a3a}
+      .s-failed{background:#fdebec;color:#9f2f2f}
+      .s-pending{background:#fff6df;color:#8b6a12}
+      .s-processing{background:#e7f0ff;color:#2458a6}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h2>Produtos Scraping - Base de Dados</h2>
+        <p class="muted">Inspeção detalhada dos produtos e respetivos dados extraídos (inclui imagens).</p>
+        <div class="row">
+          <button class="green" id="btnRefresh">Atualizar</button>
+          <button id="btnBack">Voltar ao Control Center</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <select id="retailer">
+            <option value="all">Todos retalhistas</option>
+            <option value="continente">Continente</option>
+            <option value="pingodoce">Pingo Doce</option>
+            <option value="aldi">Aldi</option>
+            <option value="auchan">Auchan</option>
+          </select>
+          <select id="status">
+            <option value="all">Todos estados</option>
+            <option value="done">done</option>
+            <option value="failed">failed</option>
+            <option value="pending">pending</option>
+            <option value="processing">processing</option>
+          </select>
+          <input id="q" placeholder="Pesquisar por nome, URL, marca, EAN, source id" style="min-width:340px" />
+          <select id="pageSize">
+            <option value="20">20 por página</option>
+            <option value="50">50 por página</option>
+            <option value="100">100 por página</option>
+          </select>
+          <button id="btnSearch">Aplicar filtros</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="pager">
+          <button id="prev">Anterior</button>
+          <span id="pageInfo" class="muted">Página 1</span>
+          <button id="next">Seguinte</button>
+          <span id="totalInfo" class="muted"></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Retailer</th>
+              <th>Estado</th>
+              <th>Produto</th>
+              <th>Preço</th>
+              <th>Categoria</th>
+              <th>IDs</th>
+              <th>Imagens</th>
+              <th>URL</th>
+              <th>Erro</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="/products.js"></script>
+  </body>
+  </html>

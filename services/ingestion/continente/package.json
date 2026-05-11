@@ -1,0 +1,16 @@
+{
+  "name": "ingestion-continente",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/normalizer.test.js",
+    "crawl:sitemap:test": "node src/sitemapCrawler.js --maxPages=1 --maxProducts=30 --delayMs=300 --concurrency=6 --retries=3 --failStopRatio=0.7 --failStopMinProcessed=400",
+    "crawl:sitemap:all": "node src/sitemapCrawler.js --delayMs=260 --concurrency=8 --retries=4 --failStopRatio=0.55 --failStopMinProcessed=3000",
+    "crawl:sitemap:all:fast": "node src/sitemapCrawler.js --delayMs=180 --concurrency=12 --retries=4 --failStopRatio=0.6 --failStopMinProcessed=5000",
+    "crawl:sitemap:batch:safe": "node src/sitemapCrawler.js --delayMs=300 --concurrency=6 --retries=4 --failStopRatio=0.5 --failStopMinProcessed=1500 --batchSize=4000 --batchPauseMs=3000 --shuffle=true",
+    "normalize:sitemap": "node src/normalizeSitemapProducts.js",
+    "enrich:nutri:test": "node src/enrichNutritionalInfo.js --maxProducts=10 --delayMs=350",
+    "enrich:nutri:all": "node src/enrichNutritionalInfo.js --maxProducts=0 --delayMs=450"
+  }
+}

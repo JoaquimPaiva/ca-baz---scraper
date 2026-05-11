@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cabaz.pt - Scraping Control Center</title>
+    <style>
+      body{font-family:Arial,sans-serif;margin:0;background:#f3f5f7;color:#1e2933}
+      .wrap{max-width:1200px;margin:24px auto;padding:0 16px}
+      .card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 6px 16px rgba(0,0,0,.07)}
+      .row{display:flex;gap:10px;flex-wrap:wrap}
+      button{padding:10px 14px;border:0;border-radius:8px;background:#0a7a35;color:#fff;font-weight:700;cursor:pointer}
+      button.alt{background:#2458a6}
+      button.warn{background:#9b2c2c}
+      pre{background:#0f172a;color:#d6e2ff;padding:12px;border-radius:8px;overflow:auto;max-height:260px}
+      table{width:100%;border-collapse:collapse;font-size:13px}
+      th,td{border-bottom:1px solid #e6edf3;padding:8px;text-align:left;vertical-align:top}
+      .muted{color:#5c6b78;font-size:12px}
+      .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+      .kpi{background:#f8fbfd;border:1px solid #e5eef5;border-radius:10px;padding:10px}
+      .kpi b{font-size:24px;display:block}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h2>Scraping Control Center</h2>
+        <p class="muted">Gestão completa do crawling resiliente com atualização em tempo real da base de dados.</p>
+        <div class="row">
+          <button id="runAll">Iniciar Crawl Completo</button>
+          <button id="recoverFailed" class="warn">Reprocessar Failed</button>
+          <button id="refresh" class="alt">Atualizar Base de Dados</button>
+          <button id="openProducts" class="alt">Ver Produtos em Detalhe</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Estado Geral da Base</h3>
+        <div class="grid" id="kpis"></div>
+      </div>
+
+      <div class="card">
+        <h3>Jobs Ativos</h3>
+        <pre id="jobs">Sem jobs ativos.</pre>
+      </div>
+
+      <div class="card">
+        <h3>Runs Recentes</h3>
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Run Key</th><th>Status</th><th>Início</th><th>Fim</th></tr>
+          </thead>
+          <tbody id="runsRows"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>Failed Recentes</h3>
+        <table>
+          <thead>
+            <tr><th>Retailer</th><th>URL</th><th>Retries</th><th>HTTP</th><th>Erro</th><th>Atualizado</th></tr>
+          </thead>
+          <tbody id="failedRows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="/ingestion.js"></script>
+  </body>
+</html>

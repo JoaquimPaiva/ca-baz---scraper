@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-04-29T22:09:36.014Z",
+  "totals": {
+    "source_products": 8000,
+    "attempted": 10,
+    "enriched_ok": 10,
+    "failed": 0
+  }
+}

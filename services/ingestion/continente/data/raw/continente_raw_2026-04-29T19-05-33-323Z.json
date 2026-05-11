@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ct-1001",
+    "name": "Café Delta Lote Chávena 250g",
+    "brand": "Delta",
+    "sku": " sku-001  ",
+    "ean": "5601082041766",
+    "price": "4,99 €",
+    "oldPrice": "5,49 €"
+  },
+  {
+    "id": "ct-1002",
+    "name": "Leite Meio Gordo Continente 1L",
+    "brand": "",
+    "sku": "milk-1l",
+    "ean": "5600000000007",
+    "price": "0.89"
+  },
+  {
+    "id": "ct-1003",
+    "title": "Arroz Agulha 1 kg",
+    "description": "Marca Continente",
+    "brand": "Continente",
+    "productId": "arrz-01",
+    "barcode": "5601234567892",
+    "currentPrice": "1,39"
+  },
+  {
+    "id": "ct-1004",
+    "name": "Água Mineral 6x1,5L",
+    "brand": "Serra",
+    "sku": "water6",
+    "ean": "",
+    "price": "2,29"
+  }
+]

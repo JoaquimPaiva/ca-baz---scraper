@@ -1,0 +1,558 @@
+[
+  {
+    "url": "https://www.continente.pt/produto/banana-continente-continente-2597619.html",
+    "source_product_id": "2597619",
+    "parse_ok": true,
+    "name": "Banana Continente",
+    "sku": "2597619",
+    "ean": "2615982000000",
+    "ean_candidates": [
+      "2615982000000",
+      "2815982000000",
+      "2100259761900"
+    ],
+    "brand": "Continente",
+    "price": 1.29,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwcd554331/images/col/259/2597619-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-continente-continente-6879912.html",
+    "source_product_id": "6879912",
+    "parse_ok": true,
+    "name": "Leite UHT Meio Gordo Continente",
+    "sku": "6879912",
+    "ean": "5601312508007",
+    "ean_candidates": [
+      "5601312508007"
+    ],
+    "brand": "Continente",
+    "price": 0.86,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw66d59f15/images/col/687/6879912-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/curgete-verde-continente-continente-2076759.html",
+    "source_product_id": "2076759",
+    "parse_ok": true,
+    "name": "Curgete Verde Continente",
+    "sku": "2076759",
+    "ean": "2615758000000",
+    "ean_candidates": [
+      "2615758000000",
+      "2815758000000",
+      "2100207675907"
+    ],
+    "brand": "Continente",
+    "price": 1.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw501f0905/images/col/207/2076759-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/cenoura-continente-continente-2885107.html",
+    "source_product_id": "2885107",
+    "parse_ok": true,
+    "name": "Cenoura Continente",
+    "sku": "2885107",
+    "ean": "5601312113980",
+    "ean_candidates": [
+      "5601312113980",
+      "5601312113997",
+      "5601312114000",
+      "5601312122739",
+      "5601312153986",
+      "5601312213680",
+      "5601312885054",
+      "5602452000017",
+      "5603323000013",
+      "5607029500006",
+      "5607695000008",
+      "5410380000012",
+      "5600336800012"
+    ],
+    "brand": "Continente",
+    "price": 1.19,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwaa0ae3ae/images/col/288/2885107-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-mimosa-mimosa-2210946.html",
+    "source_product_id": "2210946",
+    "parse_ok": true,
+    "name": "Leite UHT Meio Gordo Mimosa",
+    "sku": "2210946",
+    "ean": "5601049132995",
+    "ean_candidates": [
+      "5601049132995",
+      "2100221094609"
+    ],
+    "brand": "Mimosa",
+    "price": 0.9,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw53586675/images/col/221/2210946-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/morango-continente-continente-2471513.html",
+    "source_product_id": "2471513",
+    "parse_ok": true,
+    "name": "Morango Continente",
+    "sku": "2471513",
+    "ean": "5601312884989",
+    "ean_candidates": [
+      "5601312884989",
+      "5602484000627",
+      "5603151500006",
+      "5604512550371",
+      "5605150000037",
+      "5605650000018",
+      "5605650000094",
+      "5606146015004",
+      "5606361000229",
+      "5606561412679",
+      "5606623230012",
+      "5607667005000",
+      "5607667005017",
+      "5608388201849",
+      "5609908002007",
+      "8400048004428",
+      "8400048033503",
+      "8424296105003",
+      "8425647005003",
+      "8425957210050",
+      "8437002363031",
+      "8437002599058",
+      "8437004321060",
+      "8437005015036",
+      "8437006505208",
+      "8437009757017",
+      "2100247151300",
+      "4000007019568",
+      "5600329051322",
+      "5600329052329",
+      "5600329053326",
+      "5600329054323",
+      "5600336800173",
+      "5600348400378",
+      "5600765171011",
+      "5601312114581",
+      "5601312114598",
+      "5601312114604",
+      "5601312114611",
+      "5601312115304",
+      "5601312116905",
+      "5601312116981",
+      "5601312117636",
+      "5601312117650",
+      "5601312118145",
+      "5601312118220",
+      "5601312118442",
+      "5601312118459",
+      "5601312118466",
+      "5601312119609",
+      "5601312122166",
+      "5601312123057",
+      "5601312154884",
+      "5601312220312"
+    ],
+    "brand": "Continente",
+    "price": 2.49,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8727d039/images/col/247/2471513-cima-fora-embalagem.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/uva-branca-sem-grainha-continente-continente-7618292.html",
+    "source_product_id": "7618292",
+    "parse_ok": true,
+    "name": "Uva Branca sem Grainha Continente",
+    "sku": "7618292",
+    "ean": "5601312217718",
+    "ean_candidates": [
+      "5601312217718",
+      "2100128437271"
+    ],
+    "brand": "Continente",
+    "price": 3.49,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw5c3ca6e6/images/col/761/7618292-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/agua-sem-gas-garrafao-continente-continente-4950225.html",
+    "source_product_id": "4950225",
+    "parse_ok": true,
+    "name": "Água sem Gás Garrafão Continente",
+    "sku": "4950225",
+    "ean": "5601312027614",
+    "ean_candidates": [
+      "5601312027614"
+    ],
+    "brand": "Continente",
+    "price": 0.89,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw80b05028/images/col/495/4950225-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/clementina-mandarina-continente-continente-2165762.html",
+    "source_product_id": "2165762",
+    "parse_ok": true,
+    "name": "Clementina/Mandarina Continente",
+    "sku": "2165762",
+    "ean": "2615046000000",
+    "ean_candidates": [
+      "2615046000000",
+      "2815046000000",
+      "2100216576202"
+    ],
+    "brand": "Continente",
+    "price": 2.49,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwcc44ffc5/images/col/216/2165762-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/laranja-citrinos-do-algarve---igp-igp-algarve-igp-algarve-2507240.html",
+    "source_product_id": "2507240",
+    "parse_ok": true,
+    "name": "Laranja Citrinos do Algarve - IGP IGP Algarve",
+    "sku": "2507240",
+    "ean": "2625275000000",
+    "ean_candidates": [
+      "2625275000000",
+      "2825275000000",
+      "2100006921700"
+    ],
+    "brand": "IGP Algarve",
+    "price": 1.79,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwcb649a09/images/col/250/2507240-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-sem-lactose-mimosa-mimosa-4064882.html",
+    "source_product_id": "4064882",
+    "parse_ok": true,
+    "name": "Leite UHT Meio Gordo sem Lactose Mimosa",
+    "sku": "4064882",
+    "ean": "5603722505607",
+    "ean_candidates": [
+      "5603722505607"
+    ],
+    "brand": "Mimosa",
+    "price": 1.29,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwa6ac21f3/images/col/406/4064882-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/couve-brocolo-continente-continente-2076764.html",
+    "source_product_id": "2076764",
+    "parse_ok": true,
+    "name": "Couve Brócolo Continente",
+    "sku": "2076764",
+    "ean": "2615760000000",
+    "ean_candidates": [
+      "2615760000000",
+      "2815760000000",
+      "2100207676409"
+    ],
+    "brand": "Continente",
+    "price": 2.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwb527b076/images/col/207/2076764-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/agua-sem-gas-garrafao-continente-continente-4950222.html",
+    "source_product_id": "4950222",
+    "ean_candidates": [],
+    "ean": null,
+    "parse_ok": false,
+    "reason": "jsonld_product_not_found"
+  },
+  {
+    "url": "https://www.continente.pt/produto/massa-esparguete-pack-poupanca-continente-continente-5253941.html",
+    "source_product_id": "5253941",
+    "parse_ok": true,
+    "name": "Massa Esparguete Pack Poupança Continente",
+    "sku": "5253941",
+    "ean": "5601312066361",
+    "ean_candidates": [
+      "5601312066361"
+    ],
+    "brand": "Continente",
+    "price": 0.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw01e04d94/images/col/525/5253941-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/atum-ao-natural-tritao-tritao-7314143.html",
+    "source_product_id": "7314143",
+    "parse_ok": true,
+    "name": "Atum ao Natural Tritão",
+    "sku": "7314143",
+    "ean": "5601312100072",
+    "ean_candidates": [
+      "5601312100072"
+    ],
+    "brand": "Tritão",
+    "price": 0.87,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwe39cffa2/images/col/731/7314143-cima.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/arroz-basmati-continente-continente-4949515.html",
+    "source_product_id": "4949515",
+    "parse_ok": true,
+    "name": "Arroz Basmati Continente",
+    "sku": "4949515",
+    "ean": "5601312063346",
+    "ean_candidates": [
+      "5601312063346"
+    ],
+    "brand": "Continente",
+    "price": 1.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw3e2924b4/images/col/494/4949515-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/cenoura-continente-continente-5063155.html",
+    "source_product_id": "5063155",
+    "parse_ok": true,
+    "name": "Cenoura Continente",
+    "sku": "5063155",
+    "ean": "2625653000000",
+    "ean_candidates": [
+      "2625653000000",
+      "2825653000000",
+      "2100007967066"
+    ],
+    "brand": "Continente",
+    "price": 0.95,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwa19f7756/images/col/506/5063155-esquerdo-fatiado.png?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/ovos-classe-m-dona-gema-dona-gema-7630191.html",
+    "source_product_id": "7630191",
+    "parse_ok": true,
+    "name": "Ovos Classe M Dona Gema",
+    "sku": "7630191",
+    "ean": "5601312511823",
+    "ean_candidates": [
+      "5601312511823"
+    ],
+    "brand": "Dona Gema",
+    "price": 5.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw7f8c347b/images/col/763/7630191-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/agua-sem-gas-garrafao-luso-luso-5096262.html",
+    "source_product_id": "5096262",
+    "parse_ok": true,
+    "name": "Água sem Gás Garrafão Luso",
+    "sku": "5096262",
+    "ean": "5601163002716",
+    "ean_candidates": [
+      "5601163002716"
+    ],
+    "brand": "Luso",
+    "price": 1.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw884d6366/images/col/509/5096262-hero.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-uht-magro-sem-lactose-mimosa-mimosa-4679597.html",
+    "source_product_id": "4679597",
+    "parse_ok": true,
+    "name": "Leite UHT Magro sem Lactose Mimosa",
+    "sku": "4679597",
+    "ean": "5603722509544",
+    "ean_candidates": [
+      "5603722509544"
+    ],
+    "brand": "Mimosa",
+    "price": 1.29,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwbad38a64/images/col/467/4679597-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/pepino-continente-continente-2076815.html",
+    "source_product_id": "2076815",
+    "parse_ok": true,
+    "name": "Pepino Continente",
+    "sku": "2076815",
+    "ean": "2615781000000",
+    "ean_candidates": [
+      "2615781000000",
+      "2815781000000",
+      "2100207681502"
+    ],
+    "brand": "Continente",
+    "price": 2.69,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwb9d963d2/images/col/207/2076815-cima.png?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/acucar-branco-continente-continente-5038799.html",
+    "source_product_id": "5038799",
+    "parse_ok": true,
+    "name": "Açúcar Branco Continente",
+    "sku": "5038799",
+    "ean": "5601312064213",
+    "ean_candidates": [
+      "5601312064213"
+    ],
+    "brand": "Continente",
+    "price": 0.89,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw52fd4a99/images/col/503/5038799-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/espinafre-baby-leaf-continente-continente-7171318.html",
+    "source_product_id": "7171318",
+    "parse_ok": true,
+    "name": "Espinafre Baby Leaf Continente",
+    "sku": "7171318",
+    "ean": "5601312881537",
+    "ean_candidates": [
+      "5601312881537"
+    ],
+    "brand": "Continente",
+    "price": 1.29,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw37a7df2c/images/col/717/7171318-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/queijo-flamengo-fatiado-continente-continente-2888438.html",
+    "source_product_id": "2888438",
+    "parse_ok": true,
+    "name": "Queijo Flamengo Fatiado Continente",
+    "sku": "2888438",
+    "ean": "5601312129172",
+    "ean_candidates": [
+      "5601312129172"
+    ],
+    "brand": "Continente",
+    "price": 3.99,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw5375a1e4/images/col/288/2888438-frente-embalagem-acessorio.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/ovos-de-solo-classe-l-continente-continente-7066777.html",
+    "source_product_id": "7066777",
+    "parse_ok": true,
+    "name": "Ovos de Solo Classe L Continente",
+    "sku": "7066777",
+    "ean": "5601312508632",
+    "ean_candidates": [
+      "5601312508632"
+    ],
+    "brand": "Continente",
+    "price": 3.29,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwbcb7d138/images/col/706/7066777-esquerdo.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-continente-continente-7411429.html",
+    "source_product_id": "7411429",
+    "parse_ok": true,
+    "name": "Ovos de Ar Livre Classe M/L Continente",
+    "sku": "7411429",
+    "ean": "5601312511700",
+    "ean_candidates": [
+      "5601312511700",
+      "2100128368704"
+    ],
+    "brand": "Continente",
+    "price": 3.55,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw7764022e/images/col/741/7411429-esquerdo.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-uht-magro-continente-equilibrio-continente-equilibrio-6879889.html",
+    "source_product_id": "6879889",
+    "parse_ok": true,
+    "name": "Leite UHT Magro Continente Equilíbrio",
+    "sku": "6879889",
+    "ean": "5601312507994",
+    "ean_candidates": [
+      "5601312507994"
+    ],
+    "brand": "Continente Equilíbrio",
+    "price": 0.86,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw15bd8b5a/images/col/687/6879889-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/leite-meio-gordo-pastagem-terra-nostra-terra-nostra-5816596.html",
+    "source_product_id": "5816596",
+    "parse_ok": true,
+    "name": "Leite Meio Gordo Pastagem Terra Nostra",
+    "sku": "5816596",
+    "ean": "5601244500063",
+    "ean_candidates": [
+      "5601244500063"
+    ],
+    "brand": "Terra Nostra",
+    "price": 0.89,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwd6301fa5/images/col/581/5816596-frente.png?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/agua-sem-gas-alcalina-ph-95-garrafao-monchique-monchique-2244361.html",
+    "source_product_id": "2244361",
+    "parse_ok": true,
+    "name": "Água sem Gás Alcalina pH 9,5 Garrafão Monchique",
+    "sku": "2244361",
+    "ean": "5604172000353",
+    "ean_candidates": [
+      "5604172000353",
+      "5604172000018",
+      "5604172000049"
+    ],
+    "brand": "Monchique",
+    "price": 1.49,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw5682fc7d/images/col/224/2244361-frente.jpg?sw=280&sh=280"
+  },
+  {
+    "url": "https://www.continente.pt/produto/guardanapos-2-folhas-pack-poupanca-continente-continente-7374738.html",
+    "source_product_id": "7374738",
+    "parse_ok": true,
+    "name": "Guardanapos 2 Folhas Pack Poupança Continente",
+    "sku": "7374738",
+    "ean": "5601312606338",
+    "ean_candidates": [
+      "5601312606338"
+    ],
+    "brand": "Continente",
+    "price": 2.39,
+    "currency": "EUR",
+    "availability": "http://schema.org/InStock",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw3624c7b4/images/col/737/7374738-frente.jpg?sw=280&sh=280"
+  }
+]

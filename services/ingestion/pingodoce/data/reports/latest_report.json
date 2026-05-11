@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-04-29T22:06:43.523Z",
+  "source": "pingodoce /home/produtos discovery crawl",
+  "totals": {
+    "visited_pages": 121,
+    "product_urls": 470,
+    "parsed_ok": 470,
+    "failed": 0
+  },
+  "rates": {
+    "parsed_ok_rate": 1
+  }
+}

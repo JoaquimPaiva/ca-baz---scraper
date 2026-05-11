@@ -1,0 +1,36 @@
+{
+  "name": "ingestion-resilient",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:migrate": "node src/migrate.js",
+    "scrape:all": "node src/scrapeAll.js",
+    "recover:failed": "node src/recoverFailed.js",
+    "recover:failed:test10": "FAILED_LIMIT=10 node src/recoverFailed.js",
+    "recover:errors:test10": "FAILED_LIMIT=10 FAILED_INCLUDE_PENDING_WITH_ERROR=1 node src/recoverFailed.js",
+    "recover:fresh": "node src/recoverFresh.js",
+    "recover:fresh:test10": "FRESH_LIMIT=10 node src/recoverFresh.js",
+    "recover:fresh:pingodoce": "FRESH_RETAILER=pingodoce node src/recoverFresh.js",
+    "recover:fresh:auchan": "FRESH_RETAILER=auchan node src/recoverFresh.js",
+    "recover:fresh:aldi": "FRESH_RETAILER=aldi node src/recoverFresh.js",
+    "import:sitemaps": "node src/importSitemaps.js",
+    "queue:fill": "node src/fillQueue.js",
+    "queue:failed": "node src/queueFailed.js",
+    "queue:fresh": "node src/queueFresh.js",
+    "worker": "node src/worker.js",
+    "report": "node src/report.js",
+    "report:quality": "node src/qualityReport.js",
+    "recover:products": "node src/recoverProducts.js",
+    "queue:products": "node src/queueProducts.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cheerio": "1.0.0-rc.12",
+    "mysql2": "^3.15.1",
+    "playwright": "^1.54.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-04-29T20:39:12.803Z",
+  "source": "continente sitemap + product pages",
+  "totals": {
+    "urls_total": 96892,
+    "parsed_ok": 4464,
+    "failed": 92428
+  },
+  "rates": {
+    "parsed_ok_rate": 0.0461
+  }
+}

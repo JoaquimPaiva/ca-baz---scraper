@@ -1,0 +1,11 @@
+{
+  "name": "ingestion-pingodoce",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl:test": "node src/crawler.js --maxPages=120 --concurrency=4 --delayMs=220",
+    "crawl:all": "node src/crawler.js --maxPages=3000 --concurrency=6 --delayMs=220",
+    "normalize": "node src/normalize.js"
+  }
+}

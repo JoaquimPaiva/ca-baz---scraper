@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-04-29T21:35:07.824Z",
+  "source": "continente sitemap + product pages",
+  "totals": {
+    "urls_total": 8000,
+    "processed": 8000,
+    "parsed_ok": 4891,
+    "failed": 3109
+  },
+  "rates": {
+    "parsed_ok_rate": 0.6114
+  },
+  "failure_top_reasons": [
+    {
+      "reason": "fetch_error: HTTP 473 em https://www.continente.pt/produto/.com-tiago-cabaco-alentejo-vinho-branco-.com-7777411.html",
+      "count": 1
+    }
+  ],
+  "aborted_early": false,
+  "abort_reason": null,
+  "cursor": {
+    "start_offset": 0,
+    "processed": 8000,
+    "next_offset": 8000,
+    "remaining_after_this_batch": 88892,
+    "total_unique_urls": 96892
+  }
+}

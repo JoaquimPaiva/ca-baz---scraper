@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cabaz Alimentar - Comparador</title>
+    <style>
+      body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#1d2730}
+      .wrap{max-width:1440px;margin:26px auto;padding:0 16px}
+      .card{background:#fff;border-radius:10px;padding:14px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+      h1,h2,h3{margin-top:0}
+      .small{font-size:12px;color:#5a6570}
+      .row{display:grid;grid-template-columns:1.1fr 2fr;gap:12px}
+      table{width:100%;border-collapse:collapse;font-size:14px}
+      th,td{border-bottom:1px solid #e8edf2;padding:8px;text-align:left;vertical-align:top}
+      .price{font-weight:700;color:#0b6e31}
+      .muted{color:#697681}
+      button{padding:10px 14px;border:0;border-radius:8px;background:#0b6e31;color:#fff;font-weight:700;cursor:pointer}
+      button:hover{background:#075525}
+      .summary{display:flex;gap:20px;flex-wrap:wrap}
+      .kpi{background:#eef7f1;border:1px solid #cfe8d9;border-radius:10px;padding:10px 12px}
+      @media (max-width:900px){.row{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>Cabaz Alimentar Essencial (2026)</h1>
+        <p class="small">Regra atual: escolher o produto mais barato por item com matching semântico (keywords + filtros anti-mismatch, incluindo exclusão de pet food).</p>
+        <button id="reload">Recalcular Cabaz</button>
+      </div>
+
+      <div class="card summary">
+        <div class="kpi"><b>Total do Cabaz:</b> <span id="total">-</span></div>
+        <div class="kpi"><b>Itens encontrados:</b> <span id="found">-</span></div>
+        <div class="kpi"><b>Itens sem match:</b> <span id="missing">-</span></div>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div>
+            <h3>Lista do Cabaz</h3>
+            <table>
+              <thead><tr><th>#</th><th>Item</th></tr></thead>
+              <tbody id="leftRows"></tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Produto Mais Barato Encontrado</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Produto escolhido</th>
+                  <th>Mercado</th>
+                  <th>Preço</th>
+                </tr>
+              </thead>
+              <tbody id="rightRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/basket.js"></script>
+  </body>
+</html>

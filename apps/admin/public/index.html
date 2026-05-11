@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cabaz.pt - Painel Operacional</title>
+    <style>
+      body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#1e2933}
+      .wrap{max-width:1200px;margin:26px auto;padding:0 16px}
+      .card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+      h1,h2,h3{margin-top:0}
+      .small{font-size:13px;color:#5e6b76}
+      .grid{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+      .grid3{display:grid;gap:10px;grid-template-columns:1fr 1fr 1fr}
+      .grid4{display:grid;gap:10px;grid-template-columns:1fr 1fr 1fr 1fr}
+      input,textarea,select,button{width:100%;padding:10px;border:1px solid #cfd8df;border-radius:8px}
+      textarea{min-height:110px}
+      button{cursor:pointer;border:0;font-weight:700;background:#0b6e31;color:#fff}
+      button:hover{background:#075525}
+      .btn-secondary{background:#2e5aac}
+      .btn-secondary:hover{background:#204286}
+      .btn-warning{background:#a36a06}
+      .btn-warning:hover{background:#7f5204}
+      .btn-neutral{background:#4b5563}
+      .btn-neutral:hover{background:#374151}
+      pre{background:#101418;color:#d7fbe8;padding:12px;border-radius:8px;overflow:auto;max-height:360px}
+      .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef7f1;border:1px solid #cfe8d9;font-size:12px}
+      .flow{display:flex;gap:8px;flex-wrap:wrap}
+      @media (max-width:980px){.grid,.grid3,.grid4{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>Cabaz.pt - Painel Operacional</h1>
+        <p class="small">Centro único para crawl, normalização, enriquecimento e validação de preços por retalhista.</p>
+        <div class="flow">
+          <span class="pill">Modo seguro anti-bloqueio</span>
+          <span class="pill">Execução por jobs</span>
+          <span class="pill">Progresso em tempo real</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Pipeline recomendado</h3>
+        <p class="small">1) Crawl seguro por retalhista → 2) Normalizar → 3) (Continente) enriquecer nutrição → 4) validar em Ingestão/Cabaz</p>
+        <div class="grid4">
+          <button id="btnOpenIngestion" class="btn-neutral">Abrir Ingestão</button>
+          <button id="btnOpenBasket" class="btn-neutral">Abrir Cabaz</button>
+          <button id="btnHealth" class="btn-secondary">Testar API (/health)</button>
+          <button id="btnClearJob" class="btn-neutral">Limpar estado job</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Continente</h3>
+        <div class="grid4">
+          <button id="btnCrawlTest">Crawl teste</button>
+          <button id="btnCrawlAll" class="btn-warning">Crawl lotes seguro</button>
+          <button id="btnNormalize" class="btn-secondary">Normalizar</button>
+          <button id="btnNutri" class="btn-secondary">Nutrição (teste)</button>
+        </div>
+        <p class="small" style="margin-top:8px;">Usa lotes seguros para reduzir bloqueio de IP.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pingo Doce</h3>
+        <div class="grid4">
+          <button id="btnPingoCrawlTest">Crawl teste</button>
+          <button id="btnPingoCrawlAll" class="btn-warning">Crawl completo</button>
+          <button id="btnPingoNormalize" class="btn-secondary">Normalizar</button>
+          <button id="btnPingoQuickFlow" class="btn-secondary">Crawl+Normalize (teste)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Estado do Job</h3>
+        <div style="background:#e7edf3;border-radius:999px;height:12px;overflow:hidden;margin-bottom:10px;">
+          <div id="jobBar" style="height:12px;width:0%;background:#0b6e31;transition:width .2s ease;"></div>
+        </div>
+        <div id="jobMeta" class="small" style="margin-bottom:8px;">Sem job ativo.</div>
+        <pre id="jobOutput">Sem job ativo.</pre>
+      </div>
+
+      <div class="card">
+        <h3>Simulação rápida de cabaz</h3>
+        <div class="grid">
+          <div>
+            <label for="postal">Código postal</label>
+            <input id="postal" value="1000-001" />
+          </div>
+          <div>
+            <label for="maxStores">Máximo de lojas</label>
+            <select id="maxStores">
+              <option value="1">1 loja</option>
+              <option value="2" selected>2 lojas</option>
+            </select>
+          </div>
+        </div>
+        <label for="items" style="margin-top:10px; display:block;">Produtos (1 por linha)</label>
+        <textarea id="items">cafe delta 250g
+leite meio gordo 1L
+arroz agulha 1kg</textarea>
+        <button id="run" style="margin-top:10px;">Simular cabaz</button>
+      </div>
+
+      <div class="card">
+        <h3>Resultado da simulação</h3>
+        <pre id="output">À espera de simulação...</pre>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

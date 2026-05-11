@@ -1,0 +1,9 @@
+ALTER TABLE products ADD COLUMN description TEXT NULL AFTER name;
+ALTER TABLE products ADD COLUMN images_json JSON NULL AFTER image_url;
+ALTER TABLE products ADD COLUMN category_l1 VARCHAR(255) NULL AFTER category;
+ALTER TABLE products ADD COLUMN category_l2 VARCHAR(255) NULL AFTER category_l1;
+ALTER TABLE products ADD COLUMN category_l3 VARCHAR(255) NULL AFTER category_l2;
+ALTER TABLE products ADD COLUMN discount DECIMAL(10,2) NULL AFTER old_price;
+ALTER TABLE products ADD COLUMN pre_discount_price DECIMAL(10,2) NULL AFTER discount;
+ALTER TABLE products ADD COLUMN measurement_unit VARCHAR(64) NULL AFTER unit_price;
+ALTER TABLE products ADD COLUMN item_list_id VARCHAR(255) NULL AFTER measurement_unit;

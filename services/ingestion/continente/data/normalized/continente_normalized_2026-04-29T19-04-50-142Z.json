@@ -1,0 +1,142 @@
+[
+  {
+    "retailer": "continente",
+    "source_product_id": "ct-1001",
+    "raw": {
+      "title": "Café Delta Lote Chávena 250g",
+      "subtitle": "",
+      "brand": "Delta",
+      "sku": " sku-001  ",
+      "ean": "5601082041766",
+      "price": "4,99 €",
+      "old_price": "5,49 €"
+    },
+    "normalized": {
+      "name_norm": "cafe delta lote chavena 250g",
+      "brand_norm": "delta",
+      "sku_norm": "SKU-001",
+      "ean": "5601082041766",
+      "ean_valid": true,
+      "ean_invalid_reason": null,
+      "size_value": 250,
+      "size_unit": "g",
+      "size_in_base_unit": 250,
+      "base_unit": "g",
+      "price": 4.99,
+      "old_price": 5.49,
+      "promo_active": true,
+      "discount_percent": 9.11
+    },
+    "quality": {
+      "has_name": true,
+      "has_sku": true,
+      "has_valid_ean": true,
+      "has_price": true
+    }
+  },
+  {
+    "retailer": "continente",
+    "source_product_id": "ct-1002",
+    "raw": {
+      "title": "Leite Meio Gordo Continente 1L",
+      "subtitle": "",
+      "brand": "",
+      "sku": "milk-1l",
+      "ean": "5600000000007",
+      "price": "0.89",
+      "old_price": null
+    },
+    "normalized": {
+      "name_norm": "leite meio gordo continente 1l",
+      "brand_norm": "continente",
+      "sku_norm": "MILK-1L",
+      "ean": "5600000000007",
+      "ean_valid": true,
+      "ean_invalid_reason": null,
+      "size_value": 1,
+      "size_unit": "l",
+      "size_in_base_unit": 1000,
+      "base_unit": "ml",
+      "price": 0.89,
+      "old_price": null,
+      "promo_active": false,
+      "discount_percent": 0
+    },
+    "quality": {
+      "has_name": true,
+      "has_sku": true,
+      "has_valid_ean": true,
+      "has_price": true
+    }
+  },
+  {
+    "retailer": "continente",
+    "source_product_id": "ct-1003",
+    "raw": {
+      "title": "Arroz Agulha 1 kg",
+      "subtitle": "Marca Continente",
+      "brand": "Continente",
+      "sku": "arrz-01",
+      "ean": "5601234567892",
+      "price": "1,39",
+      "old_price": null
+    },
+    "normalized": {
+      "name_norm": "arroz agulha 1 kg",
+      "brand_norm": "continente",
+      "sku_norm": "ARRZ-01",
+      "ean": "5601234567892",
+      "ean_valid": true,
+      "ean_invalid_reason": null,
+      "size_value": 1,
+      "size_unit": "kg",
+      "size_in_base_unit": 1000,
+      "base_unit": "g",
+      "price": 1.39,
+      "old_price": null,
+      "promo_active": false,
+      "discount_percent": 0
+    },
+    "quality": {
+      "has_name": true,
+      "has_sku": true,
+      "has_valid_ean": true,
+      "has_price": true
+    }
+  },
+  {
+    "retailer": "continente",
+    "source_product_id": "ct-1004",
+    "raw": {
+      "title": "Água Mineral 6x1,5L",
+      "subtitle": "",
+      "brand": "Serra",
+      "sku": "water6",
+      "ean": "",
+      "price": "2,29",
+      "old_price": null
+    },
+    "normalized": {
+      "name_norm": "agua mineral 6x1,5l",
+      "brand_norm": "serra",
+      "sku_norm": "WATER6",
+      "ean": null,
+      "ean_valid": false,
+      "ean_invalid_reason": "length_not_13",
+      "size_value": 1.5,
+      "size_unit": "l",
+      "size_in_base_unit": 1500,
+      "base_unit": "ml",
+      "price": 2.29,
+      "old_price": null,
+      "promo_active": false,
+      "discount_percent": 0
+    },
+    "quality": {
+      "has_name": true,
+      "has_sku": true,
+      "has_valid_ean": false,
+      "has_price": true
+    }
+  }
+]
